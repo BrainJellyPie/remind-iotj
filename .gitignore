@@ -1,0 +1,7 @@
+data/
+models/
+results/
+*.so
+__pycache__/
+*.pyc
+.venv/
